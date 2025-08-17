@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+wandb/
+save/
+figures/*
+processed_data/*
+unsloth_compiled_cache/
+tsne*
+run_all_*
+fed_train_glue_norm_zx.py
+fed_train_glue_reverse_zx.py
+fed_train_glue_zx_classifier.py
+fed_train_glue_zx_epoch.py
+plot_norm.py
+test_sst2.py
+checkpoint/*
+data/*
+client_states/
+assets/
