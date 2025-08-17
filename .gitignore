@@ -9,7 +9,8 @@ figures/*
 processed_data/*
 unsloth_compiled_cache/
 tsne*
-run_all_*
+scripts/
+# run_all_*
 fed_train_glue_norm_zx.py
 fed_train_glue_reverse_zx.py
 fed_train_glue_zx_classifier.py
